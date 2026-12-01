@@ -15,4 +15,26 @@ const myFunction=function(){
 console.log(typeof myFunction);//object
 console.log(typeof bignum);//bigint
 console.log(typeof myObj);
+// +++++++++++++++++++++++++++++++++++++
+//Types of memory
+//stack memory(Primitive) copy milta h, Heap Memory(Non-Primitive)reference milta h
+let emailId="doriduseja@google.com"
+let anotherId=emailId
+anotherId="chaiaurcode"
+console.log(anotherId);
+console.log(emailId);
+//moving on to heap memory
+let userOne={
+    email:"dori@google.com",
+    upi:"user@ybl"
+}//ek heap memory m ja chuka h
+let userTwo=userOne
+//userone aur usertwo will get reference of heap memory.
+userTwo.email="shivi@google.com"
+console.log(userOne.email);
+console.log(userTwo.email);
+//therefore answer will be same for both of them as it is modified.
+
+
+
 
